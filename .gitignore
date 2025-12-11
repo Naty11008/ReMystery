@@ -1,0 +1,33 @@
+# Dependencias
+node_modules/
+
+# Base de datos local
+database.sqlite
+database.db
+*.sqlite
+*.db
+
+# Archivos de seeds que generen bases nuevas
+seed.sql
+
+# Archivos del servidor que se generan o no deben subirse
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Entornos
+.env
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+*.log
+
+# Carpetas de build
+dist/
+build/

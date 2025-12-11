@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Re:Mystery</title>
+</head>
+<body>
+    <h1>🔍 Re:Mystery: Empezando un query desde cero en otra tabla</h1>
+    <h3>
+        En el mundo de Re:Zero nuestro protagonisa Subaru Natsuki 
+        tiene el poder de regresar de la muerte (RBD) para evitar 
+        los bucles de muertes interminables Subaru utiliza datos 
+        importantes que averigua en cada bucle para evitar la muerte 
+        a veces no lograndolo en el primer intento sin embargo en su última 
+        muerte Equidna la bruja de la avaricia decide hacerle una 
+        prueba de su determinación bloqueando sus recuerdos para 
+        complicarle el idear un plan de escape de repetir esa misma 
+        muerte advirtiendole a Subaru que aún después de volver 
+        a morir por “esa persona” volvería a perder sus recuerdos 
+        por lo que es necesario tratar de averiguar quién es 
+        “esa persona” antes de que pueda actuar nuevamente y lo 
+        vuelva a matar. 
+        Subaru empieza su busqueda para encontrar a su 
+        asesino en medio de un viaje de regreso de la capital de Lugunica,
+        con eso en mente Subaru deduce que su asesino esta con él en el viaje 
+        o alguien que en el futuro se atravesará en el camino hacia Lugunica 
+        pues aún quedan días para llegar y el RBD no lo regresa tantos días atrás
+        asi que con eso en mente Subaru decide comenzar con preguntarle por algo 
+        inusual a su espíritu "Beatrice".
+    </h3>
+    <h3>
+        Es aquí donde comienza el juego de encontrar el asesino de Subaru con comandos de SQL 
+        averiguarás el nombre de algunas tablas y de algunos datos de los personajes del universo de 
+        Re:Zero con consultas de SQL. El juego es muy simple utiliza consultas de SQL para 
+        recopilar información y pistas que delaten al culpable, una vez logres dar con el 
+        nombre del posible culpable colocalo en el espacio de "El asesino es:" para ver si
+        tenías razón o por el contrario necesitas seguir buscando, para dar más tensión al 
+        asunto solo tendrás 3 oportunidades de escribir el culpable asi que decifra la 
+        información con cuidado y recuerda que tras averiguar el nombre del culpable utiliza 
+        el nombre y apellidos en caso de que tenga apellido el culpable.
+    </h3>
+    <h3>
+        ¡¡¡¡¡Que te diviertas!!!!!
+    </h3>
+    <h3>
+        Comienza con consultar quién es Beatrice en la tabla characters y después habla con
+        ella consultando la tabla dialogues.
+    </h3>
+    <h2>Escribe tus consultas SQL aquí:</h2>
+
+    <textarea id="editor" placeholder="SELECT * FROM characters;"></textarea>
+    <button id="run">Ejecutar SQL</button>
+
+    <h2>Resultados:</h2>
+    <pre id="output"></pre>
+
+
+
+    <h2>El Asesino es:</h2>
+
+<input id="killerInput" placeholder="Escribe el nombre del asesino" />
+
+<button id="checkKiller">Enviar</button>
+
+<p id="killerResult"></p>
+
+    <script src="app.js"></script>
+</body>
+</html>

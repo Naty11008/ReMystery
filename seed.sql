@@ -1,0 +1,313 @@
+-- -----------------------------------------------------
+-- Tabla: characters
+-- -----------------------------------------------------
+
+DROP TABLE IF EXISTS `characters`;
+
+CREATE TABLE `characters` (
+  `id` INTEGER PRIMARY KEY,
+  `name` VARCHAR(255),
+  `gender` VARCHAR(255),
+  `age` INTEGER,
+  `race` VARCHAR(255),
+  `element_power` VARCHAR(255),
+  `authorities_o_blessings` VARCHAR(255),
+  `social_status` VARCHAR(255)
+);
+
+-- -----------------------------------------------------
+-- Insertar personajes
+-- -----------------------------------------------------
+
+INSERT INTO `characters` (`id`, `name`, `gender`, `age`, `race`, `element_power`, `authorities_o_blessings`, `social_status`) VALUES
+(1, 'Satella', 'Femenino', 400, 'Medio elfo', 'Sombra', 'Envidia', 'La Bruja de los Celos'),
+(2, 'Equidna', 'Femenino', 400, 'Humano', 'Todos los 6 Elementos', 'Avaricia', 'La Bruja de la Avaricia'),
+(3, 'Reinhard Van Astrea', 'Masculino', 20, 'Humano', 'Fuego', 'Santo de la Espada, numerosas otras', 'Guardia Real'),
+(4, 'Emilia', 'Femenino', 115, 'Medio elfo', 'Fuego', 'desconocido', 'Candidata a Reina'),
+(8, 'Subaru Natsuki', 'Masculino', 18, 'Humano', 'Sombra', 'Retorno por Muerte, Pereza, Avaricia', 'Caballero Real'),
+(11, 'Beatrice', 'Femenino', 400, 'Espíritu Artificial', 'Sombra', 'desconocido', 'Espíritu por contrato con Subaru'),
+(12, 'Rem', 'Femenino', 18, 'Oni', 'Agua', 'desconocido', 'Sirvienta de Roswaal L. Mathers'),
+(13, 'Ram', 'Femenino', 18, 'Oni', 'Aire', 'desconocido', 'Sirvienta de Roswaal L. Mathers'),
+(21, 'Rui Arneb', 'Femenino', 0, 'Humano', 'desconocido', 'Gula', 'Arzobispo de la Gula'),
+(22, 'Sekhmet', 'Femenino', 400, 'Gigante', 'desconocido', 'Pereza', 'la Bruja de la Pereza'),
+(23, 'Wilhelm Van Astrea', 'Masculino', 62, 'Humano', 'desconocido', 'desconocido', 'Demonio de la Espada'),
+(27, 'Mimi Pearlbaton', 'Femenino', 15, 'Semihumano', 'Tierra', 'Trisección', 'Miembro de Colmillo de Hierro'),
+(28, 'Crusch Karsten', 'Femenino', 21, 'Humano', 'Aire', 'Lectura de Viento', 'Candidata al Trono'),
+(32, 'Typhon', 'Femenino', 400, 'Humano', 'desconocida', 'Soberbia', 'La Bruja de la Soberbia'),
+(33, 'Félix Argyle', 'Masculino', 20, 'Semihumano', 'Agua', 'Divina del Agua', 'Caballero Real'),
+(38, 'Garfiel Tinsel', 'Masculino', 15, 'Semihumano', 'Tierra', 'Espíritus de la Tierra', 'Miembro de la facción de Emilia'),
+(41, 'Petelgeuse Romanée-Contí', 'Masculino', 402, 'Humano', 'Tierra', 'Pereza', 'Arzobispo de la Pereza'),
+(42, 'Minerva', 'Femenino', 400, 'Humano', 'desconocido', 'Ira', 'La Bruja de la Ira'),
+(44, 'Otto Suwen', 'Masculino', 21, 'Humano', 'Tierra', 'Lenguaje del Alma', 'Consejero de la Fracción de Emilia'),
+(45, 'Roswaal L. Mathers', 'Masculino', 400, 'Humano', 'Todos los 6 Elementos', 'Protección Divina de la Hechicería', 'Hechicero más Poderoso de Lugunica'),
+(47, 'Aldebaran', 'Masculino', 40, 'Humano', 'Tierra', 'Reformación de la Matrix', 'Caballero Real'),
+(48, 'Priscilla Barielle', 'Femenino', 20, 'Humano', 'Fuego', 'Rueda del Sol', 'Candidata al Trono'),
+(51, 'Rye Batenkaitos', 'Masculino', 0, 'Humano', 'desconocido', 'Gula', 'Arzobispo de la Gula'),
+(52, 'Carmillia', 'Femenino', 400, 'Humano', 'desconocido', 'Lujuria', 'La Bruja de la Lujuria'),
+(58, 'Anastacia Hoshin', 'Femenino', 23, 'Humano', 'desconocido', 'desconocido', 'Candidata al Trono'),
+(59, 'Julius Juukulius', 'Masculino', 22, 'Humano', 'Desconocido', 'Recolección de Espíritus', 'Caballero Real'),
+(61, 'Roy alphard', 'Masculino', 0, 'Humano', 'desconocido', 'Gula', 'Arzobispo de la Gula'),
+(62, 'Daphne', 'Femenino', 400, 'Humano', 'desconocido', 'Gula', 'La Bruja de la Gula'),
+(66, 'Petra Leyte', 'Femenino', 13, 'Humano', 'Luz', 'desconocido', 'Sirvienta de Roswaal L. Mathers'),
+(68, 'Felt', 'Femenino', 15, 'Humano', 'Aire', 'Desconocido', 'Candidata al Trono'),
+(71, 'Sirius Romanée-Contí', 'Femenino', 150, 'Humano', 'desconocido', 'Ira', 'Arzobispo de la Ira'),
+(76, 'Rom', 'Masculino', 120, 'Gigante', 'desconocido', 'desconocido', 'Miembro de la Facción de Felt'),
+(77, 'Ricardo Welkin', 'Masculino', 40, 'Semihumano', 'Desconocido', 'Desconocido', 'Miembro de Colmillo de Hierro'),
+(81, 'Regulus Corneas', 'Masculino', 150, 'Humano', 'desconocido', 'Avaricia', 'Arzobispo de la Avaricia'),
+(87, 'Frederica Baumann', 'Femenino', 22, 'Semihumano', 'desconocido', 'desconocido', 'Sirvienta de Roswaal L. Mathers'),
+(88, 'Todd Fang', 'Masculino', 20, 'Semihumano', 'desconocido', 'desconocido', 'Soldado Vollachiano'),
+(91, 'Capella Emerada Lugunica', 'Femenino', 60, 'Humano', 'desconocido', 'Lujuria', 'Arzobispo de la Lujuria'),
+(97, 'Kurgan', 'Masculino', 40, 'Semihumano', 'Desconocido', 'Desconocido', 'Soldado de Vollachia'),
+(99, 'Elsa Granhiert', 'Femenino', 23, 'Humano', 'desconocido', 'desconocido', 'Cazadora de Entrañas'),
+(100, 'Pandora', 'Femenino', 400, 'Humano', 'Desconocido', 'Vanagloria', 'La Bruja de la Vanagloria');
+
+-- -------------------------------------------
+-- Tabla: dialogues
+-- -------------------------------------------
+DROP TABLE IF EXISTS dialogues;
+
+CREATE TABLE dialogues (
+  'id' INTEGER PRIMARY KEY,
+  'name' VARCHAR(255),      
+  'dialogue' TEXT,          
+  'mood' VARCHAR(255)
+);
+-- -------------------------------------------
+-- Insertar: Diálogos
+-- -------------------------------------------
+INSERT INTO dialogues (id, name, dialogue, mood) VALUES
+(1823, "Satella", "Te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo, te amo.", "siniestra"),
+(9471, "Echidna", "Cada nombre que se te menciona te puede ayudar a dar con esa persona o lo olvidaste, solo recuerda que a veces no es natural decir el apellido de tus amigos o personas.", "siniestra"),
+(5204, "Reinhard Van Astrea", "Reinhard se inclinó para examinar la zona afectada, sintiendo una presencia que no lograba identificar. Su instinto de caballero le advirtió que algo más grande se ocultaba bajo la evidencia superficial.", "tenso"),
+(3342, "Emilia", "Hola Subaru, ¿Todo esta en orden? Es que te ves algo tensón o preocupado, ¿Hay algo que detectaron como una amenaza?.", "alegre"),
+(1159, "Beatrice", "Algo sospechoso sobre alguien que quiere asesinarte!? Vamos de camino regreso a Lugunica, estoy muy al pendiente de todo lo que ocurre y para nada he notado de los que estamos aquí instintos asesinos.", "confundida"),
+(6720, "Rem", "El señor Otto me pidio que en cuando te encontrará te dijiera que lo buscarás que descubrió algo importante.", "feliz"),
+(9031, "Ram", "Lo más seguro que ese par de imbeciles esten juntos ahora mismo asi que buscalos.", "seria"),
+(2488, "Rui Arneb", "Rui Arneb recorrió la habitación con una calma escalofriante, analizando cada imperfección en la escena. Su voz fría reveló una conclusión inquietante que nadie había considerado.", "calmado"),
+(3477, "Sekhmet", "Sekhmet bostezó mientras señalaba un patrón extraño en el lugar, como si no pudiera evitar la pereza incluso en momentos críticos. Aun así, lo que dijo contenía una verdad indiscutible.", "serio"),
+(9104, "Wilhelm Van Astrea", "Wilhelm analizó la escena con la experiencia de décadas de batalla. Afirmó que el aura del lugar le recordaba conflictos antiguos que jamás creyó volver a experimentar.", "tenso"),
+(1284, "Mimi Pearlbaton", "Mimi brincó animada al encontrar un objeto que brillaba débilmente. Aunque no entendía su propósito, estaba convencida de que era algo muy importante.", "emocionado"),
+(4429, "Crusch Karsten", "--------------------------------------------------------------------------------------------------------------.", "inconsiente"),
+(7310, "Typhon", "Typhon se giró con una sonrisa misteriosa, señalando algo que los demás ni siquiera habían notado. Su tono despreocupado contrastaba con lo inquietante de sus palabras.", "sorprendido"),
+(6002, "Félix Argyle", "Ohh es eso o alguien quedo muy asustado de la ultima vez que estuviste apunto de morir Miau.", "picaron"),
+(8794, "Garfiel Tinsel", "Pero para su suerte tengo un mapa -mapworld- de muchos de los rincones de este mundo.", "feliz"),
+(4688, "Petelgeuse Romanée-Contí", "Tu la mataste, tu la mataste, tu la mataste, tu la mataste, tu la mataste, tu la mataste, tu la mataste, tu la mataste, tu la mataste, tu la mataste, tu la mataste.", "alterado"),
+(9532, "Minerva", "Minerva se adelantó con una expresión suave e intentó calmar al grupo. Propuso una teoría lógica que redujo la tensión y devolvió la esperanza a los presentes.", "calmado"),
+(3381, "Otto Suwen", "Es el libro de la sabiduria  tal parece que ahora es más magico, se pueden tomar objetos de locaciones que tu eligas, supongo que debe servir para algo.", "feliz"),
+(4319, "Roswaal L. Mathers", "La razón por la que solicite hablar con Beatrice es que ya sé que la Maestra te puso un desafío para esta aventura o ¿me estoy equivoco?.", "siniestro"),
+(8177, "Aldebaran", "De cualquier forma contigo aquí estoy seguro que todo saldrá muy bien, asegurate que todo este bien como siempre, me haces un favor si buscas ala princesa, Priscilla, asegurate que este bien porfavor.", "siniestro"),
+(1430, "Priscilla Barielle", "Viniste solo porque Al te lo pidió verdad, a ver si no estoy haciendo travesuras o metiendome en problema.", "furiosa"),
+(5501, "Rye Batenkaitos", "Rye confesó que había sentido una presencia inquietante desde su llegada. Aunque trataba de mantenerse firme, el miedo en su voz era evidente.", "nervioso"),
+(6228, "Carmillia", "Carmillia observó la escena con ojos tristes, afirmando que algo más profundo estaba sucediendo. Su tono melancólico impregnó la habitación de una sensación pesada.", "triste"),
+(2891, "Anastacia Hoshin", "Supongo que vienes a veriguar más acerca de la forma de recuperar los recuerdos de Rem y Julius.", "segura"),
+(9603, "Julius Juukulius", "Julius pidió silencio para poder explicar un patrón que había identificado. Sus palabras, elegantes y precisas, demostraron que estaba más atento que cualquiera.", "serio"),
+(7750, "Roy Alphard", "Roy Alphard examinó cada rincón con una atención perturbadora. Afirmó que había un orden detrás del caos, aunque identificarlo requeriría un esfuerzo mayor.", "tenso"),
+(4810, "Daphne", "Daphne soltó una risa siniestra mientras conectaba las últimas piezas de su teoría. Aunque parecía disfrutar demasiado del momento, su análisis era acertado.", "furioso"),
+(3199, "Petra Leyte", "Petra recordó repentinamente un detalle que había visto en el camino. El súbito impacto del recuerdo la obligó a compartirlo, aún nerviosa.", "asustado"),
+(8702, "Felt", "Igual ya no me moleste así que vete de aquí.", "gruñona"),
+(6944, "Sirius Romanée-Contí", "Sirius expresó sus emociones de forma explosiva al notar una irregularidad en la escena. Su reacción, intensa y desgarradora, sacudió incluso a los más calmados.", "furioso"),
+(1120, "Rom", "Rom rascó su barba mientras examinaba una marca en la madera. Dijo haber visto algo parecido en su juventud, aunque no recordaba exactamente dónde.", "tenso"),
+(2543, "Ricardo Welkin", "Ricardo comparó huellas y rastros hasta dar con una coincidencia inesperada. Su habilidad para detectar detalles fue crucial para avanzar.", "serio"),
+(6012, "Regulus Corneas", "Regulus describió con orgullo la perfección de su análisis, como si el caso girara únicamente en torno a él. Aun así, su observación resultó sorprendentemente útil.", "calmado"),
+(8337, "Frederica Baumann", "Frederica olfateó suavemente el aire, percibiendo un aroma extraño que no cuadraba con el entorno. Su intuición la llevó a encontrar un objeto parcialmente oculto.", "sorprendido"),
+(7761, "Todd Fang", "Todd estudió minuciosamente las huellas en el suelo y repasó mentalmente rutas posibles de escape. Su método lógico marcó un nuevo rumbo para la investigación.", "serio"),
+(3024, "Capella Emerada Lugunica", "Capella criticó con dureza la manera en que los demás habían investigado la escena. A pesar de su crueldad, señaló un error importante que nadie había notado.", "furioso"),
+(9009, "Kurgan", "Kurgan observó la oscuridad del pasillo y sintió una presencia acechante. Sus palabras fueron breves, pero su tono revelaba verdadero miedo.", "asustado"),
+(1443, "Elsa Granhiert", "Elsa examinó el rastro con una precisión aterradora. Sus ojos brillaron con una mezcla de placer y curiosidad que puso nervioso a más de uno.", "triste"),
+(6890, "Pandora", "Pandora habló con una calma siniestra, reescribiendo mentalmente los hechos mientras los narraba. Su interpretación alteró por completo la percepción del incidente.", "calmado"),
+(9982, "Satella", "Quierete un poco más, quierete un poco más, quierete un poco más, quierete un poco más, quierete un poco más, quierete un poco más, quierete un poco más, quierete un poco más.", "siniestra"),
+(4320, "Echidna", "Se ve que tu curiosidad por resolver esto te a llevado a poder hablar conmigo, sin duda es muy interesante.", "risueña"),
+(2849, "Reinhard Van Astrea", "Reinhard sostuvo la espada firmemente mientras percibía un desequilibrio en la atmósfera. Su intuición le advertía que algo terrible estaba a punto de revelarse.", "serio"),
+(5631, "Emilia", "Todo esta bien, es un alivio, oye Subaru ¿No quieres quedarte un momento a descansar? es que... De verdad creo que lo necesitas.", "preocupada"),
+(9101, "Beatrice", "Si tienes alguna inquietud vamos con Félix, él es el único que puede sentir inteciones como esas, asi que deja de paniquiarte en vano y consultemos eso para que ya te tranquilices.", "Seria"),
+(6394, "Rem", "Ya estamos al tanto de la situación de tu inquietud Subaru-kun.", "alegre"),
+(8010, "Ram", "Simple Garfiel te esta buscando también por que también descubrió algo importante.", "tranuila"),
+(2991, "Rui Arneb", "Rui Arneb deslizó sus dedos sobre una superficie dañada, reconociendo una textura demasiado familiar. Algo en esa marca le recordó un peligro que creía extinguido.", "asustado"),
+(5540, "Sekhmet", "Sekhmet señaló perezosamente una anomalía en la disposición de los objetos. Aunque habló con desgano, su comentario tenía una precisión sorprendente.", "calmado"),
+(8872, "Wilhelm Van Astrea", "Wilhelm comparó la escena con antiguas batallas que había presenciado. Sus palabras, cargadas de melancolía, hicieron que los demás se quedaran en silencio.", "serio"),
+(1128, "Mimi Pearlbaton", "Mimi brincó emocionada al observar luces diminutas parpadeando en el aire. Aunque no comprendía su origen, sentía que algo mágico estaba ocurriendo.", "feliz"),
+(3641, "Crusch Karsten", "----------------------------------------------------------------------------------------------------------------------------------------------.", "inconciente"),
+(9001, "Typhon", "Typhon rió mientras seguía un rastro casi invisible en la pared. Aunque parecía tomarlo como un juego, cada una de sus observaciones era acertada.", "sorprendido"),
+(2793, "Félix Argyle", "Te sientes en peligro!? No es normal después de la batalla en pristella!?.", "confundido"),
+(7440, "Garfiel Tinsel", "Pero solo funciona sabiendo el lugar y el objeto que quieres tomas fastidiosamente.", "furioso"),
+(1830, "Petelgeuse Romanée-Contí", "¿Fuiste tú? ¿fuiste tú? ¿fuiste tú? ¿fuiste tú? ¿fuiste tú? ¿fuiste tú? ¿fuiste tú? ¿fuiste tú? ¿fuiste tú? Te estoy preguntando.", "alterado"),
+(4419, "Minerva", "Minerva se arrodilló y colocó su mano sobre el suelo, percibiendo vibraciones inusuales. Explicó que la energía parecía haber sido distorsionada recientemente.", "calmado"),
+(9122, "Otto Suwen", "Creemos que esto te ayudará en cumplir tu prueba pero no sabemos que objeto vayas a ocupar ¿Alguna idea?.", "feliz"),
+(1305, "Roswaal L. Mathers", "Pero mira quienes por fin se dejan ver, ya pensaba yo que me iban a venir a buscar.", "alegre"),
+(6629, "Aldebaran", "Hola colega, ¿Cómo te va? ¿Qué si hay algo que me preocupa? Estoy supervisando que todo este en orden, estas muy preocupado por lo que pueda llegar a pasar ehhh.", "calamdo"),
+(7534, "Priscilla Barielle", "Ya no pierdas tu tiempo, porque mejor no molestas a las otras candidatas como Anastacia o la enana de Felt, Crusch no creo que sea buena idea.", "diva"),
+(3901, "Rye Batenkaitos", "Rye afirmó haber oído un susurro proveniente de la oscuridad. Su rostro pálido demostraba que no estaba fingiendo miedo.", "asustado"),
+(2840, "Carmillia", "Carmillia observó la escena con ojos húmedos, afirmando que algo en el aire le resultaba trágicamente familiar. Su tristeza afectó a todos.", "triste"),
+(5549, "Anastacia Hoshin", "Futuramente vamos a hacer esa expedición que les mencione no te impacientes es que no se el lugar para encontrar los libros de los muertos, libros que registran todo de la vida de una persona.", "calmada"),
+(7741, "Julius Juukulius", "Julius explicó con elegancia un detalle técnico que nadie había considerado. Su análisis elevó el entendimiento del grupo al instante.", "serio"),
+(9180, "Roy Alphard", "Roy Alphard entrecerró los ojos al notar una simetría peculiar en la escena. Aseguró que ese orden no era coincidencia, sino un mensaje.", "tenso"),
+(1604, "Daphne", "Daphne jugó con un objeto encontrado mientras exponía una teoría escalofriante. Su risa, aunque inquietante, parecía revelar una verdad importante.", "furioso"),
+(8933, "Petra Leyte", "Petra observó un pequeño detalle que había pasado desapercibido incluso para los más analíticos. Aunque temerosa, sabía que debía compartirlo.", "asustado"),
+(6772, "Felt", "No tengo nada importante que decirte además de que necesitas un descanso pareces un fantasma sin futuro aparente.", "feliz"),
+(5343, "Sirius Romanée-Contí", "Sirius comenzó a reír de forma frenética mientras analizaba una marca en la pared. Su emoción fluctuaba peligrosamente entre euforia y furia.", "furioso"),
+(3562, "Rom", "Rom comentó que ciertos objetos parecían haber sido movidos recientemente. Su experiencia le decía que algo no encajaba en la escena.", "nervioso"),
+(7121, "Ricardo Welkin", "Ricardo observó el terreno con la precisión de un cazador experimentado. Encontró un patrón irregular en las huellas que podría indicar un escape apresurado.", "tenso"),
+(3810, "Regulus Corneas", "Regulus comentó con vanidad que él habría organizado la escena de otra forma. A pesar de su ego, señaló un detalle que resultó útil.", "calmado"),
+(6724, "Frederica Baumann", "Frederica detectó un olor extraño que no pertenecía al lugar. Con un paso firme, se dirigió hacia la fuente, segura de que encontraría algo importante.", "sorprendido"),
+(4461, "Todd Fang", "Todd analizó cuidadosamente el patrón de manchas en el suelo. Su análisis frío y clínico ofreció una nueva interpretación del incidente.", "serio"),
+(9144, "Capella Emerada Lugunica", "Capella se burló de los intentos fallidos del grupo por comprender la situación. Sin embargo, señaló un error que cambió la investigación por completo.", "furioso"),
+(3011, "Kurgan", "Kurgan avanzó con cautela mientras examinaba una grieta profunda. Aseguró que algo había forcejeado allí recientemente.", "tenso"),
+(1550, "Elsa Granhiert", "Elsa sonrió de forma inquietante mientras tocaba un objeto afilado encontrado en la escena. Parecía disfrutar del ambiente tenso que la rodeaba.", "feliz"),
+(9801, "Pandora", "Pandora cerró los ojos y reinterpretó los eventos como si los hubiera presenciado. Su explicación tan serena como perturbadora reescribió la narrativa del caso.", "calmado"),
+(5433, "Satella", "No mueras, no mueras, no mueras, no mueras, no mueras, no mueras, no mueras, no mueras, no mueras, no mueras, no mueras, no mueras, no mueras, no mueras.", "triste"),
+(7981, "Echidna", "Pero bueno ya que tu curiosidad te trajo hasta aquí porque no te recompenso por ello se ve que estas algo perdido con este desafío.", "tranquila"),
+(9077, "Reinhard Van Astrea", "Reinhard alzó la vista de la evidencia y aseguró que había una fuerza invisible alterando todo. Su tono serio bastó para que nadie dudara de sus palabras.", "tenso"),
+(1189, "Emilia", "Emilia tocó un objeto helado que parecía conservar un recuerdo antiguo. La sensación que la recorrió era tan fría como familiar.", "nervioso"),
+(6677, "Beatrice", "Pero por lo visto estas muy raro e interesado en eso, ni hablar te voy a seguir el juego, es mejor eso a querer ver a Roswaal o Emilia como me lo pediste.", "resignada"),
+(7421, "Rem", "Además cuando esaba buscandote me encontré a mi hermana con otro recado para ti Subaru-kun.", "feliz"),
+(3550, "Ram", "Barusu por fin te dignas a aparecer después de alterar un poco a todos por aquí con tu inquietud.", "furiosa"),
+(4991, "Rui Arneb", "Rui Arneb cerró los ojos y afirmó que podía sentir un rastro emocional en el aire. La inquietud en su voz era palpable.", "asustado"),
+(8510, "Sekhmet", "Sekhmet apenas levantó la mirada mientras mencionaba un detalle crucial. Su aparente desinterés no evitó que su comentario fuera acertado.", "calmado"),
+(9003, "Wilhelm Van Astrea", "Wilhelm comentó que el olor de la escena le recordaba una batalla antigua. Aunque no lo dijo, sus ojos mostraban dolor.", "serio"),
+(1980, "Mimi Pearlbaton", "Mimi señaló una pequeña marca brillante con emoción infantil. Aunque la situación era seria, su entusiasmo contagió al grupo.", "emocionado"),
+(7264, "Crusch Karsten", "----------------------------------------------------------------------------------------------------------------------------------------------------------.", "inconciente"),
+(1465, "Typhon", "Typhon caminó entre los objetos esparcidos y señaló un patrón que nadie veía. Su sonrisa traviesa no le quitó credibilidad a su observación.", "sorprendido"),
+(7099, "Félix Argyle", "Aún que ya enserio he sentido que algunos tienen ese instinto sobre todo Aldebaran pero es obvio, estamos en guardia de lo que pueda aparecer en el camino, disculpa si no fui de mucha ayuda.", "serio"),
+(9632, "Garfiel Tinsel", "Recuerda que también debes saber el lugar Jefe, si gustas puedes checar el mapa -mapworld- y te podemos decir que objetos se supone que hay ahí.", "serio"),
+(5580, "Petelgeuse Romanée-Contí", "Petelgeuse se estremeció mientras analizaba las paredes, murmurando frases incomprensibles. Su comportamiento inquietó profundamente al equipo.", "asustado"),
+(6277, "Minerva", "Minerva colocó la mano sobre un objeto y afirmó que transmitía una energía incompleta. Su tono calmado dio un nuevo enfoque al análisis.", "calmado"),
+(3128, "Otto Suwen", "Al fin llegas, ya sabemos que estas en una prueba de Equidna y creo que esto es clave para resolver tu prueba.", "emocionado"),
+(7770, "Roswaal L. Mathers", "No te puedo dar muchos detalles Subaru, si la Mestra te coloco este desafío seráporque puedes cumplirlo, lo único que te voy a decir es que Rem y Ram quieren verte, y de preferencia busca a las dos si.", "siniestro");
+
+-- ----------------------------------
+-- Tabla: mapworld
+-- ----------------------------------
+
+CREATE TABLE mapworld (
+    id INTEGER PRIMARY KEY,
+    location TEXT NOT NULL,
+    objects TEXT
+);
+
+-- -------------------------------------------
+-- Insertar: Locaciones
+-- -------------------------------------------
+
+INSERT INTO mapworld (id, location, objects) VALUES
+(1, 'Mansión_de_Roswaal', 'Biblioteca, habitaciones, sala de reuniones'),
+(2, 'Biblioteca_Secreta', 'Libros mágicos, tomo de contratos, puerta dimensional'),
+(3, 'Santuario_de_las_Bestias', 'Tumba de Echidna, piedras antiguas'),
+(4, 'Pristella', 'Canales, torres de agua, distrito comercial'),
+(5, 'Ciudad_de_Lugunica', 'Mercado, plaza central, guardias reales'),
+(6, 'Bosque_de_Elior', 'Bestias mágicas, árboles helados'),
+(7, 'Casa_de_Subaru_(Japón)', 'Consola, futón, televisor'),
+(8, 'Casa_de_Emilia', 'Hielo mágico, sala espiritual'),
+(9, 'Capital_Real_de_Lugunica', 'Castillo real, calles comerciales'),
+(10, 'Castillo_de_Crusch', 'Salón principal, sala de estrategia'),
+(11, 'Refugio_de_Otto', 'Archivos, mapas, carromato'),
+(12, 'Villa_Irlam', 'Pozos, casas de aldeanos'),
+(13, 'Cueva_de_las_Bestias_Blancas', 'Huesos, restos congelados'),
+(14, 'Santuario_del_Dragón', 'Estatua del dragón, altar'),
+(15, 'Casa_de_Ram_y_Rem', 'Habitaciones gemelas, utensilios de limpieza'),
+(16, 'Bosque_de_Arlam', 'Criaturas mágicas, senderos ocultos'),
+(17, 'Posada_de_Pristella', 'Comedor, habitaciones para huéspedes'),
+(18, 'Templo_del_Juicio', 'Piedras antiguas, restos de magia'),
+(19, 'Cueva_de_Garfiel', 'Rocas, armas viejas'),
+(20, 'Puente_de_Pristella', 'Cuerdas, mecanismos hidráulicos'),
+(21, 'Cuartel_de_los_Caballeros', 'Armaduras, armas, escudos reales'),
+(22, 'Torre_del_Sabio_Flugel', 'Libros antiguos, mecanismos mágicos'),
+(23, 'Puesto_de_Otto_(comercio)', 'Rollos, especias, inventario'),
+(24, 'Sala_de_Reuniones_de_Roswaal', 'Documentos, mesa redonda'),
+(25, 'Santuario_de_la_Bruja', 'Runa espiritual, altar oscuro'),
+(26, 'Hogar_de_Petra', 'Ropa, recuerdos familiares'),
+(27, 'Carromato_de_Subaru', 'Ropa, provisiones, herramientas'),
+(28, 'Taller_de_Ferrius', 'Arcos, cadenas, equipo de ingeniería'),
+(29, 'Casa_de_aldeanos_en_Irlam', 'Utensilios domésticos, muebles'),
+(30, 'Hospital_de_Pristella', 'Camas, medicinas, agua curativa'),
+(31, 'Torre_de_Prisma', 'Cristales, focos mágicos'),
+(32, 'Callejón_de_la_Capital', 'Barriles, cajas, telas'),
+(33, 'Rincones_del_Castillo_Real', 'Documentos, armaduras antiguas'),
+(34, 'Zona_Portuaria_de_Pristella', 'Barcos, redes, agua canalizada'),
+(35, 'Casa_de_Echidna_(mundo_onírico)', 'Mesa de té, sillas blancas, libros flotantes');
+
+
+-- ----------------------------------------------
+-- Tabla: torre_del_sabio_flugel
+-- ----------------------------------------------
+
+CREATE TABLE torre_del_sabio_flugel (
+    id INTEGER PRIMARY KEY,
+    name TEXT NOT NULL,
+    moments TEXT NOT NULL
+);
+
+-- -------------------------------------------
+-- Insertar: momentos
+-- -------------------------------------------
+
+INSERT INTO torre_del_sabio_flugel (id, name, moments) VALUES
+(104, 'Subaru Natsuki', 'Revisando el mapa mientras descansa en una carreta'),
+(217, 'Emilia', 'Jugando con Puck mientras habla sobre el clima'),
+(332, 'Rem', 'Preparando té caliente para todos en el campamento'),
+(489, 'Ram', 'Criticando la lentitud del grupo mientras limpia su arma'),
+(563, 'Beatrice', 'Consultando un grimorio antiguo para detectar amenazas'),
+(611, 'Otto Suwen', 'Negociando precios con comerciantes al costado del camino'),
+(742, 'Garfiel', 'Cazando un jabalí mágico para la cena del grupo'),
+(805, 'Roswaal L. Mathers', 'Contemplando el horizonte mientras piensa en estrategias'),
+(914, 'Petra Leyte', 'Organizando la mochila de Subaru para mantenerla ordenada'),
+(1023, 'Frederica Baumann', 'Afilando una daga mientras vigila el camino'),
+(1167, 'Faris', 'Cantando una melodía para animar al grupo'),
+(1249, 'Julius Juukulius', 'Entrenando movimientos de espada durante una parada'),
+(1318, 'Anastasia Hoshin', 'Tomando notas sobre posibles oportunidades comerciales'),
+(1472, 'Crusch Karsten', 'Discutiendo tácticas de seguridad para la caravana'),
+(1526, 'Felix Argyle', 'Curando pequeñas heridas causadas por el viaje'),
+(1684, 'Wilhelm van Astrea', 'Meditando mientras recuerda batallas pasadas'),
+(1745, 'Priscilla Barielle', 'Observándose en un espejo y quejándose del polvo del camino'),
+(1882, 'Reinhard van Astrea', 'Asegurándose de que el grupo mantenga una formación segura'),
+(1937, 'Betty', 'Creando una pequeña barrera mágica para proteger el descanso'),
+(2056, 'Subaru Natsuki', 'Contando chistes malos para levantar el ánimo del grupo'),
+(2104, 'Emilia', 'Recolectando agua fresca de un río cercano'),
+(2217, 'Rem', 'Cosiendo ropa dañada durante el viaje'),
+(2332, 'Ram', 'Revisando hierbas medicinales en su bolso'),
+(2489, 'Otto Suwen', 'Discutiendo una ruta alterna para evitar un bosque peligroso'),
+(2563, 'Beatrice', 'Creando un pequeño hechizo de iluminación para avanzar de noche'),
+(2611, 'Garfiel', 'Retando a Subaru a una carrera por el sendero'),
+(2742, 'Subaru Natsuki', 'Escribiendo sus experiencias del viaje en un cuaderno'),
+(2805, 'Petra Leyte', 'Recogiendo flores para decorar el campamento'),
+(2914, 'Frederica Baumann', 'Revisando el estado de los caballos de la caravana'),
+(3023, 'Julius Juukulius', 'Ayudando a entrenar a un joven viajero que encontraron'),
+(3167, 'Crusch Karsten', 'Analizando el clima y prediciendo una tormenta cercana'),
+(3249, 'Felix Argyle', 'Preparando un ungüento para pies cansados del grupo'),
+(3318, 'Roswaal L. Mathers', 'Observando señales mágicas en el viento'),
+(3472, 'Reinhard van Astrea', 'Cortando un tronco caído para despejar el camino'),
+(3526, 'Wilhelm van Astrea', 'Contando historias antiguas para pasar el tiempo'),
+(3684, 'Priscilla Barielle', 'Exigiendo que se prepare una comida más sofisticada'),
+(3745, 'Anastasia Hoshin', 'Preparando documentos para futuros acuerdos comerciales'),
+(3882, 'Faris', 'Dando ánimos a un viajero herido'),
+(3937, 'Betty', 'Regañando a Subaru por entrar a un portal mágico sin permiso'),
+(4056, 'Emilia', 'Ayudando a un niño perdido a encontrar su caravana'),
+(4142, 'Rem', 'Llenando cantimploras con agua purificada mágicamente'),
+(4209, 'Ram', 'Haciendo una fogata mientras murmura que Subaru es inútil'),
+(4321, 'Garfiel', 'Trepando un árbol para vigilar si hay peligro cerca'),
+(4470, 'Subaru Natsuki', 'Tropezándose con una piedra y fingiendo que fue intencional'),
+(4528, 'Petra Leyte', 'Decorando el campamento con piedras bonitas que encontró'),
+(4661, 'Otto Suwen', 'Teniendo una discusión absurda con un comerciante terco'),
+(4702, 'Beatrice', 'Detectando rastros débiles de magia en el aire'),
+(4829, 'Reinhard van Astrea', 'Asegurando un puente inestable con cuerdas nuevas'),
+(4935, 'Crusch Karsten', 'Analizando huellas sospechosas encontradas en el camino'),
+(5027, 'Felix Argyle', 'Curando a un animal herido que encontraron en la ruta'),
+(5130, 'Priscilla Barielle', 'Exigiendo que Subaru cargue su equipaje “por estatus”'),
+(5291, 'Frederica Baumann', 'Preparando alimentos con ingredientes recolectados'),
+(5376, 'Wilhelm van Astrea', 'Enseñando a Petra cómo usar un cuchillo correctamente'),
+(5423, 'Julius Juukulius', 'Conversando con Otto sobre la diplomacia entre caravanas'),
+(5564, 'Reinhard van Astrea', 'Ayudando a mover una carreta atascada en el barro'),
+(5632, 'Subaru Natsuki', 'Intentando contar un chiste que nadie entiende'),
+(5771, 'Emilia', 'Creando esculturas pequeñas de hielo para entretener a Petra'),
+(5829, 'Ram', 'Afilando un cuchillo mientras mira a Subaru con desaprobación'),
+(5964, 'Rem', 'Preparando un brebaje energizante para continuar el viaje'),
+(6028, 'Garfiel', 'Buscando frutas salvajes para complementar la comida'),
+(6172, 'Beatrice', 'Encantando una lámpara para que dure más horas encendida'),
+(6249, 'Anastasia Hoshin', 'Evaluando el valor de un mineral encontrado por Garfiel'),
+(6393, 'Roswaal L. Mathers', 'Riendo misteriosamente sin motivo aparente'),
+(6458, 'Felix Argyle', 'Aplicando vendajes a Subaru tras otro accidente menor'),
+(6582, 'Crusch Karsten', 'Planificando los turnos de vigilancia nocturna'),
+(6691, 'Wilhelm van Astrea', 'Contemplando el paisaje con nostalgia'),
+(6745, 'Petra Leyte', 'Intentando imitar la magia de Emilia sin éxito'),
+(6888, 'Reinhard van Astrea', 'Persiguiendo a un ladrón que intentó robar al campamento'),
+(6932, 'Subaru Natsuki', 'Profundamente dormido cuando un joven semihumano entro en escena, sin usar nada de magia mató a Subaru encajandole su hacha en la cabeza partiendola en dos'),
+(7044, 'Betty', 'Sellando un área peligrosa para que nadie entre accidentalmente');
